@@ -1,0 +1,9 @@
+.content-maker{
+	color: white;
+	text-align: center;
+	width: 80px!important;
+	background: #222;
+	padding: 4px;
+	border-radius: 8px;
+	cursor: pointer;
+}
