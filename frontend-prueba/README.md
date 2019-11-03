@@ -3,7 +3,7 @@
 Este proyecto esta desarrollado en ReactJS, para ponerlo en funcionamiento de seguir los siguientes pasos:
 1.  Ubicarse en la carpeta del proyecto
 ```
-    cd /prueba-tecnica/frontend-prueba
+    ../prueba-tecnica/frontend-prueba
 ```
 2.  Descargar dependencias
 ```
@@ -17,7 +17,7 @@ Este proyecto esta desarrollado en ReactJS, para ponerlo en funcionamiento de se
 Es importante que ya el proyecto del backend también este en funcionamiento
 *  En su navegador ir a la siguiente url
 ```
-    [http://localhost:3000/]
+    http://localhost:3000/
 ```
 Se abrirá un mapa donde se cargarán los eventos que usted vaya agregando, si este mapa aparece ya esta funcionando correctamente el proyecto
 ## Agregar un evento
