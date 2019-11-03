@@ -11,10 +11,10 @@
 4. Desarrollar servicio para filtrar los eventos a ser visualizados en el mapa por las keywords
 
 # Solución
-Para dar cumplimiento a los requerimientos planteados se desarrollo dos proyectos, ambos se encuentran en este repositorio, estos corresponden al frontend y backend de la aplicación, identificados por las siguientes:
+Para dar cumplimiento a los requerimientos planteados se desarrollo dos proyectos, ambos se encuentran en este repositorio, estos corresponden al **Backend** Y **Frontend** de la aplicación, identificados por las siguientes:
 ```bash
-    ./frontend-prueba
     ./backend-prueba
+    ./frontend-prueba
 ```
 Dentro de cada proyecto se encuentra las indicaciones de como ponerlo en funcionamiento
 ### Autor
