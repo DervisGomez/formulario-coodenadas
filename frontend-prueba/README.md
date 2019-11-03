@@ -35,5 +35,5 @@ Se abrirá un mapa donde se cargarán los eventos que usted vaya agregando, si e
 *  Hay dos opciones hacer click sobre la palabra que desea eliminar en la lista de palabras claves o presionar el botón limpiar debajo del listado
 *  En ambos caso se cargará nuevamente el listado de los eventos en el mapa
 
-###Autor
+### Autor
 Ing. Dervis Gómez
