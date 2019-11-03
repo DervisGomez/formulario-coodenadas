@@ -43,7 +43,7 @@ Ponerlo en funcionamiento con Docker
 ## Probar funcionamiento
 *  En su navegador ir a la siguiente url
 ```
-    [http://localhost:8888/api](http://localhost:8888/api)
+    http://localhost:8888/api
 ```
 *  Debe aparecer un mensaje como el siguiente
 ```
