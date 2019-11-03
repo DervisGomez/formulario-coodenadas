@@ -1,9 +1,5 @@
-Prueba Tecnica en sosafe
-=======================
-
-Requerimientos
---------------
-
+# Prueba Tecnica en sosafe
+## Requerimientos
 1. Desarrollar un formulario para ingresar eventos cuyos inputs son
 - Coordenadas
 - Descripción
@@ -16,3 +12,11 @@ Requerimientos
 3. Desarrollar API con endpoints POST/GET para los eventos anteriormente mencionados
 
 4. Desarrollar servicio para filtrar los eventos a ser visualizados en el mapa por las keywords
+
+# Solución
+Para dar cumplimiento a los requerimientos planteados se desarrollo dos proyectos, ambos se encuentran en este repositorio, estos corresponden al frontend y backend de la aplicación, identificados por las siguientes:
+```bash
+frontend-prueba
+backend-prueba
+```
+Dentro de cada proyecto se encuentra las indicaciones de como ponerlo en funcionamiento
