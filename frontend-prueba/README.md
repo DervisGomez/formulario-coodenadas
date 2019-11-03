@@ -1,4 +1,4 @@
-# Frontend de prueba tecnica en SOFASE
+# Frontend de prueba tecnica en SOSAFE
 ## Desplegar
 Este proyecto esta desarrollado en ReactJS, para ponerlo en funcionamiento de seguir los siguientes pasos:
 1.  Ubicarse en la carpeta del proyecto
