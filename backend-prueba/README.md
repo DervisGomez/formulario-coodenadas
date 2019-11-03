@@ -1,4 +1,4 @@
-# Backend de prueba tecnica en SOFASE
+# Backend de prueba tecnica en SOSAFE
 ## Pre-Requisitos
 Para desplegar este proyecto debe tener instalado las siguientes herramientas:
 ```
@@ -49,6 +49,6 @@ Ponerlo en funcionamiento con Docker
 ```
     api prueba tecnica las rutas de los end point deben seguir la regla : /api/url
 ```
-Ya es api esta lista para usarse
+Ya la api está lista para usarse
 ### Autor
 Ing. Dervis Gómez
