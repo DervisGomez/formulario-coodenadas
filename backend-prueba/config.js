@@ -6,7 +6,7 @@ var config = {
  		port: process.env.DB_URI || 'mongodb://localhost/prueba'
 	},
 	redis :{
- 		port : process.env.REDISCLOUD_URL || 'redis://127.0.0.1:6379'
+ 		port : process.env.REDIS_URL || 'redis://127.0.0.1:6379'
  	},
 	token:{
 		secret : 'wusecrettoken',

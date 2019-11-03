@@ -9,15 +9,12 @@ exports.socket = (io,socket,client) => {
         if(room.cant==1)
             socket.leave('sin-filter')
         socket.join(room.word.toUpperCase())
-        io.of('/'+room.word.toUpperCase()).clients((error, clients) => {
-          console.log(clients); // => [PZDoMHjiu8PYfRiKAAAF, Anw2LatarvGVVXEIAAAD]
-        });
     });
 
     socket.on('room-remove', function(room) {
         if (room.cant>1) {
             for (var i = room.words.length - 1; i >= 0; i--) {
-                socket.leave(romm.words[i].toUpperCase())
+                socket.leave(room.words[i].toUpperCase())
             }
             socket.join('sin-filter')
         }else{

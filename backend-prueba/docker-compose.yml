@@ -1,0 +1,22 @@
+version: '3'
+services:
+  myapp:
+    container_name: myapp
+    restart: always
+    build: .
+    ports:
+      - '8888:8888'
+    links:
+      - redis
+      - mongo
+    environment:
+    - REDIS_URL=redis://myapp-redis
+    - DB_URI=mongodb://mongo:27017/prueba
+    - NODE_ENV=development
+    - PORT=8888
+  mongo:
+    container_name: myapp-mongo
+    image: 'mongo:4'
+  redis:
+    container_name: myapp-redis
+    image: 'redis:4.0.11'

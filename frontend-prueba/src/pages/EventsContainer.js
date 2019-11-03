@@ -2,7 +2,9 @@ import React from 'react'
 import Events from './Events'
 import Loading from '../components/Loading'
 import url from '../config'
-import socket from '../socket'
+import socketIOClient from "socket.io-client";
+
+var socket={}
 
 class EventsContainer extends React.Component {
 
@@ -15,6 +17,7 @@ class EventsContainer extends React.Component {
 	}
 
 	async componentDidMount (){
+		socket = socketIOClient(url);
     	socket.on('newEvent', (data) =>{
     		console.log(data)
     		var list=this.state.data
@@ -95,11 +98,11 @@ class EventsContainer extends React.Component {
 		var rows = this.state.keywords
 		var dataSocket={}
 		if(index<0){
+			dataSocket = {cant:2,words:this.state.keywords}
 			await this.setState({
 				keywords:[],
 				loading:true
 			})
-			dataSocket = {cant:2,words:this.state.keywords}
 		}else{
 			var row = this.state.keywords[index]			
 			rows.splice(index, 1);

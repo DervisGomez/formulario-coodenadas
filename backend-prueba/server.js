@@ -21,7 +21,7 @@ client.on("message", async function(channel, message){
     	io.sockets.in(keywords[i]).emit(channel,event)
     }
     io.sockets.in('sin-filter').emit(channel,event)
-})
+}) 
 
 io.on('connection', socket => {
 
