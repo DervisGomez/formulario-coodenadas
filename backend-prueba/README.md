@@ -11,7 +11,7 @@ Para desplegar este proyecto debe tener instalado las siguientes herramientas:
 ## Desplegar (Opción 1)
 1.  Ubicarse en la carpeta del proyecto
 ```
-    /prueba-tecnica/backend-prueba
+    ../prueba-tecnica/backend-prueba
 ```
 2.  Descargar dependencias
 ```
@@ -29,7 +29,7 @@ Para desplegar este proyecto debe tener instalado las siguientes herramientas:
 Ponerlo en funcionamiento con Docker
 1.  Ubicarse en la carpeta del proyecto
 ```
-    /prueba-tecnica/backend-prueba
+    ../prueba-tecnica/backend-prueba
 ```
 2. Compilar con el siguiente comando:
 ```
@@ -43,7 +43,7 @@ Ponerlo en funcionamiento con Docker
 ## Probar funcionamiento
 *  En su navegador ir a la siguiente url
 ```
-    [http://localhost:8888/api]
+    http://localhost:8888/api
 ```
 *  Debe aparecer un mensaje como el siguiente
 ```
